@@ -11,7 +11,7 @@ Kami membangun **Platform Digital Terintegrasi** yang menggabungkan website comp
 | Akses | Tautan |
 | :--- | :--- |
 | **Repositori Utama (Monorepo)** | [CC256-MargaKontraktor/MargaKontraktor-Web-APP](https://github.com/CC256-MargaKontraktor/MargaKontraktor-Web-APP) |
-| **Website Utama (Frontend)** | https://marga-kontraktor.netlify.app |
+| **Website Utama (Frontend)** | https://marga-kontraktor.pages.dev |
 | **Layanan AI & Swagger UI (FastAPI)** | https://pikri25-marga-kontraktor-ai-api.hf.space/docs |
 | **Dasbor Analitik RAB (Streamlit)** | https://dashboard-margakontraktor.streamlit.app |
 | **Model AI & Artefak (Google Drive)** | [Unduh Model AI — Tim A26-CS256](https://drive.google.com/drive/folders/1USHxuJILDHyIk2iRPfAO9lai2y_sNGLd?usp=sharing) |
